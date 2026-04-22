@@ -1,0 +1,7 @@
+mjai-env/
+logs*/
+__pycache__/
+*.pyc
+examples/
+mortal.zip
+mortal/
